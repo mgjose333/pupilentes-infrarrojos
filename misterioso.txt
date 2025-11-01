@@ -1,0 +1,32 @@
+# Archivo misterioso.txt
+# ¿Podrás descubrir los secretos escondidos?
+
+Nombre: Alicia
+Edad: 23
+Ciudad: Tuxtla
+Aprendizaje: Python básico
+
+Nombre: Bruno
+Edad: 27
+Ciudad: Monterrey
+Aprendizaje: Programación paralela
+
+Coordenadas: 16.759, -93.113
+Clave: ZX-1024
+Mensaje: "La lógica es el puente entre la mente y la máquina."
+
+Nombre: Carla
+Edad: 21
+Ciudad: Puebla
+Aprendizaje: Inteligencia Artificial
+
+Dato curioso: El primer programa fue escrito por Ada Lovelace en 1843.
+Número secreto: 42
+Pista: Buscar líneas que contengan la palabra "Aprendizaje"
+Código binario: 01001000 01101111 01101100 01100001
+
+Nombre: Diego
+Edad: 24
+Ciudad: Guadalajara
+Aprendizaje: Ciencia de datos
+Mensaje oculto: "El conocimiento no ocupa espacio, pero sí memoria."
